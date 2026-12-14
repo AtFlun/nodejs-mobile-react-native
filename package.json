@@ -62,7 +62,7 @@
     "url": "https://github.com/AtFlun/nodejs-mobile-react-native/issues"
   },
   "peerDependencies": {
-    "react-native": ">=0.88.1"
+    "react-native": ">=0.89.0"
   },
   "peerDependenciesMeta": {
     "react-native": {
@@ -81,7 +81,7 @@
     "registry": "https://registry.npmjs.org/"
   },
   "prebuiltAssets": {
-    "version": "v24.19.0",
+    "version": "v26.14.0",
     "sources": [
       "https://gitee.com/AtFlun/nodejs-mobile/releases/download",
       "https://github.com/AtFlun/nodejs-mobile/releases/download"
