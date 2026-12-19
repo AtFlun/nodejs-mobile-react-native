@@ -81,7 +81,7 @@
     "registry": "https://registry.npmjs.org/"
   },
   "prebuiltAssets": {
-    "version": "v26.14.0",
+    "version": "v26.15.0",
     "sources": [
       "https://gitee.com/AtFlun/nodejs-mobile/releases/download",
       "https://github.com/AtFlun/nodejs-mobile/releases/download"
