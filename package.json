@@ -62,7 +62,7 @@
     "url": "https://github.com/AtFlun/nodejs-mobile-react-native/issues"
   },
   "peerDependencies": {
-    "react-native": ">=0.89.0"
+    "react-native": ">=0.89.1"
   },
   "peerDependenciesMeta": {
     "react-native": {
